@@ -35,41 +35,40 @@
 
 ---
 
-mail_lens_repo/
-├── app/
-│   ├── __init__.py
-│   ├── api.py                 # FastAPI: /health, /classify/batch, /export/results.csv
-│   ├── classifier.py          # эмбеддинги + cosine + softmax + ранжирование категорий
-│   ├── embeddings.py          # загрузка sentence-transformers и embed_texts()
-│   ├── email_parser.py        # парсинг .eml/.msg + извлечение текста/метаданных
-│   ├── preprocessing.py       # очистка/нормализация текста (если используется)
-│   ├── security.py            # флаги prompt-injection/phishing risk (если используется)
-│   └── config.py              # settings: threshold/top_n/model/temperature и т.п.
-│
-├── ui/
-│   └── streamlit_app.py        # Streamlit UI: загрузка писем, таблица результатов, download CSV
-│
-├── data/
-│   └── samples/
-│       ├── test_finance.eml
-│       ├── test_phishing.eml
-│       └── test_with_attachment.eml
-│
-├── results/
-│   └── results.csv             # накопительный CSV-лог результатов (генерируется/обновляется)
-│
-├── logs/                       # логи приложения (опционально)
-│
-├── docker/
-│   ├── Dockerfile              # сборка образа (api/ui) под docker-compose
-│   └── docker-compose.yml      # запуск api (8000) + ui (8501)
-│
-├── tests/                      # тесты (опционально)
-│
-├── requirements.txt
-├── README.md
-├── ARCHITECTURE.md
-└── EVALUATION.md
+mail_lens_repo/  
+├── app/  
+│   ├── __init__.py  
+│   ├── api.py                 # FastAPI: /health, /classify/batch, /export/results.csv  
+│   ├── classifier.py          # эмбеддинги + cosine + softmax + ранжирование категорий  
+│   ├── embeddings.py          # загрузка sentence-transformers и embed_texts()  
+│   ├── email_parser.py        # парсинг .eml/.msg + извлечение текста/метаданных  
+│   ├── preprocessing.py       # очистка/нормализация текста (если используется)  
+│   ├── security.py            # флаги prompt-injection/phishing risk (если используется)  
+│   └── config.py              # settings: threshold/top_n/model/temperature и т.п.  
+│  
+├── ui/  
+│   └── streamlit_app.py        # Streamlit UI: загрузка писем, таблица результатов, download CSV  
+│  
+├── data/  
+│   └── samples/  
+│       ├── test_finance.eml  
+│       ├── test_phishing.eml  
+│       └── test_with_attachment.eml  
+│  
+├── results/  
+│   └── results.csv             # накопительный CSV-лог результатов (генерируется/обновляется)  
+│  
+├── logs/                       # логи приложения (опционально)  
+│  
+├── docker/  
+│   ├── Dockerfile              # сборка образа (api/ui) под docker-compose  
+│   └── docker-compose.yml      # запуск api (8000) + ui (8501)  
+│  
+├── tests/                      # тесты (опционально)  
+│  
+├── requirements.txt  
+├── README.md  
+└── ARCHITECTURE.md  
 
 
 ---

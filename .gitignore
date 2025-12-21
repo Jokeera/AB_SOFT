@@ -1,7 +1,6 @@
 __pycache__/
 *.pyc
-.venv/
-.ipynb_checkpoints/
 results/*.csv
-results/*.jsonl
 logs/*.log
+.DS_Store
+
